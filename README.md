@@ -1,10 +1,12 @@
-# Nallavade Vinod Kumar — Cloud, Integration & AI Architect
+# Nallavade Vinod Kumar — Enterprise Cloud, Integration & AI Architect
 
-Responsive, standalone website ready for GitHub Pages. Open index.html locally.
-Review the public-facing project and financial metrics before publication. Employers and clients are intentionally omitted. The AI section describes hands-on applied solution work, not a claim of production client deployments.
+A responsive, standalone site prepared for GitHub Pages. No build step or dependencies.
 
-1. Create or use your YOUR-USERNAME.github.io repository.
-2. Upload index.html and .nojekyll to the main branch root.
-3. In Settings → Pages, select Deploy from a branch, main, / (root), and save.
+## Update the existing site
+1. Review the consulting language, certification claims and case study figures for accuracy and public-disclosure permission.
+2. Open the existing repository that publishes vinodnallavade.github.io.
+3. Replace the root index.html with the supplied index.html, keeping .nojekyll and existing repository settings.
+4. Commit to the branch already configured under Settings → Pages. GitHub Pages will redeploy the updated site.
+5. Visit https://vinodnallavade.github.io/ after deployment succeeds.
 
-Documentation: https://docs.github.com/en/pages/quickstart
+The contact calls to action use LinkedIn; no booking account, tracking platform, or contact backend has been configured. The applied AI projects are explicitly identified as labs, demos and architectural exploration rather than production client deployments.

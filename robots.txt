@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vinodnallavade.github.io/sitemap.xml
